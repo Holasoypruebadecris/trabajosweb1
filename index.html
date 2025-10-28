@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario HTML</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body style="margin: 0; background-color: #e9ecef; font-family: Arial;">
+    <div style="width: 98%; max-width: 850px; margin: 40px auto; box-shadow: 0 0 10px brown; border-radius: 18px;">
+        <div style="background-color: #007bff; padding: 25px; text-align: center; color: white; border-radius: 18px 18px 0px 0px;">
+            <h1 style="font-size: 24px; margin: 0;">Sistema de registro</h1>
+        </div>
+        <div style="background-color: #343a40; padding: 15px; text-align: center;">
+            <h3 style="color: white; font-size: 18px; margin-bottom: 15px;">Menu</h3>
+            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 15px;">
+                <button type="button" class="btn btn-primary">Estudiante</button>
+                <button type="button" class="btn btn-secondary">Carreras</button>
+                <button type="button" class="btn btn-success">Maestrias</button>
+                <button type="button" class="btn btn-outline-warning">Warning</button>
+                <button type="button" class="btn btn-outline-info">Info</button>
+                <button type="button" class="btn btn-outline-light">Light</button>
+            </div>
+        </div>
+        <div style="padding: 30px;">
+            <h2 style="font-size: 20px; margin-bottom: 20px;">Formulario de Registro</h2>
+            <form>
+                <label style="font-weight: bold;">Nombre:</label><br>
+                <input type="text" name="nombre" required style="width: 100%; padding: 8px; margin-bottom: 12px; border: 1px solid #ccc; border-radius: 10px;">
+                <label style="font-weight: bold;">Correo:</label><br>
+                <input type="email" name="gmail" required style="width: 100%; padding: 8px; margin-bottom: 12px; border: 1px solid #ccc; border-radius: 10px;">
+                <label style="font-weight: bold;">Fecha:</label><br>
+                <input type="date" name="fecha" style="width: 100%; padding: 8px; margin-bottom: 12px; border: 1px solid #ccc; border-radius: 10px;">
+                <label style="font-weight: bold;">Carrera:</label><br>
+                <select name="carrera" style="width: 100%; padding: 8px; margin-bottom: 12px; border: 1px solid #ccc; border-radius: 10px;">
+                    <option value="">Seleccione</option>
+                    <option value="">Sistemas</option>
+                    <option value="">Contabilidad</option>
+                </select>
+                <label style="font-weight: bold;">Edad:</label>
+                <input type="number" name="edad" min="18" max="100" style="width: 100%; padding: 8px; margin-bottom: 12px; border: 1px solid #ccc; border-radius: 10px;">
+                <label style="font-weight: bold;">Turno:</label>
+                <input type="radio" name="turno" value="manana"> Mañana
+                <input type="radio" name="turno" value="tarde"> Tarde
+                <br><br>
+                <label style="font-weight: bold;">Servicios:</label>
+                <input type="checkbox" name="biblioteca"> Biblioteca
+                <input type="checkbox" name="deportes"> deportes
+                <br><br>
+                <label style="font-weight: bold;">Comentarios:</label>
+                <textarea name="comentarios" rows="3" style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 10px;"></textarea>
+                <button type="submit" class="btn btn-primary">Enviar</button>
+                <button type="reset" class="btn btn-secondary">Limpiar</button>
+            </form>
+        </div>
+        <div style="background-color: #333; padding: 12px; text-align: center; color: white; border-radius: 0 0 18px 18px;">
+            <h4>Universidad 2025</h4>
+        </div>
+    </div>
+
+
+    
+</body>
+</html>
